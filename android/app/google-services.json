@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243923479624",
+    "project_id": "cafedalat-baaff",
+    "storage_bucket": "cafedalat-baaff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243923479624:android:080bfab51d8f9407673c7d",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOT44zZi2m-NnRgBmbz568X6AOObIRBn4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
